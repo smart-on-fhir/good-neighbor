@@ -33,4 +33,4 @@ EHR Good Neighbor is an effort by the SMART Health IT Project and the FHIR commu
         <i class="icon fas fa-search"></i>
     </span> Explore the Ecosystem
 </h3>
-- [Neighborhood Exchange](https://ehr-good-neighbor.vercel.app/) community issue tracking site
+- [Neighborhood Exchange](https://www.cms.gov/initiatives/health-technology-ecosystem/overview/early-adopters-all-pledgees/additional-use-case/additional-use-case-bulk-fhir) community issue tracking site
